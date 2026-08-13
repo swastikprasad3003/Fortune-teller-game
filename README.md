@@ -12,6 +12,8 @@
 
     if(game2=="ok"):
         print("Let's play")
+        print("SO let's play\nI'm giving you 5 colours to choose: RED🔴, BLUE🔵, GREEN🟢, YELLOW🟡, ORANGE🟠")
+
         while True:
 
             a= input("Which colour which colour do you choose?🧐🧐: ").lower()
